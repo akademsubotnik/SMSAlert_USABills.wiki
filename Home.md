@@ -1,16 +1,4 @@
 Welcome to the SMSAlert_USABills wiki!
 
-Govtrack.us
------------
-               billparser.py                    phone_determineaction.py
-_______________________
-|    ______________   |
-|   | /\/\/\/\/\/  |  |
-|   | /\/\/\/\/\/  |  |
-|   | /\/\/\/\/\/  |  |  --> {DI : B} -->
-|   | /\/\/\/\/\/  |  |
-|   | /\/\/\/\/\/  |  |
-|   | /\/\/\/\/\/  |  |
-|    ______________   |
-|                     |
-________________________
+
+(bp.py)Govtrack.us --> (bp.py)ParseBills --> (bp.py){DI : B} --> (pda.py) 
